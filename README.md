@@ -2,7 +2,7 @@
 
 ### A case study in Powell, OH
 
-Finds an efficient route for plowing and salting every road in a district, using real road data from Powell, Ohio.
+A high school project that finds an efficient route for plowing and salting every road in a district, using real road data from Powell, Ohio.
 
 I pitched the idea to Powell city officials and presented it at the 2023 Interdisciplinary Research Fall Forum, hosted by The Ohio State University's Translational Data Analytics Institute.
 
@@ -13,6 +13,8 @@ I pitched the idea to Powell city officials and presented it at the 2023 Interdi
 *How many times each road gets driven. Left: a simulated driver. Right: the optimized route. Darker means fewer repeat passes.*
 
 ## The problem
+
+This started as a high school project. While I was learning to drive, I noticed how inconsistently the roads were plowed on my way to school. I looked into why, and found that each driver was choosing their own route.
 
 Winter road preparation is difficult, in both timely implementation and cost-efficiency to the taxpayer. Currently the City of Powell has separated the city into districts, with each district assigned to a driver. The roads are assigned priorities ranging from 1-4 (4 being the highest), ideally the driver would choose a road with a higher priority over a road with a lower priority, but it is not a requirement.
 
