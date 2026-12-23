@@ -4,6 +4,8 @@ Finds an efficient route for plowing and salting every road in a district, using
 
 I pitched the idea to Powell city officials and presented it at the 2023 Interdisciplinary Research Fall Forum, hosted by The Ohio State University's Translational Data Analytics Institute.
 
+**[See the poster (PDF)](poster.pdf)**
+
 ![Number of times each road is driven: a typical driver's route on the left, the optimized route on the right](results.png)
 
 *How many times each road gets driven. Left: a simulated driver. Right: the optimized route. Darker means fewer repeat passes.*
@@ -55,4 +57,4 @@ To try another district, make a data file in the same format and change `FILE_NA
 
 ## Credits
 
-By Neena Naikar, with Shuang Song and Rongjun Qin of The Ohio State University. From our poster, *Greedy-Driven Algorithm for Snow Plow Route Optimization: A case study in Powell, OH*.
+By Neena Naikar, with Shuang Song and Rongjun Qin of The Ohio State University. From our poster, [*Greedy-Driven Algorithm for Snow Plow Route Optimization: A case study in Powell, OH*](poster.pdf).
