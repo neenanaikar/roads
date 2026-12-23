@@ -2,9 +2,9 @@
 
 ### A case study in Powell, OH
 
-A high school project that finds an efficient route for plowing and salting every road in a district, using real road data from Powell, Ohio.
+A high school project to plan an efficient snow plow route that covers every road in a district. I met with city officials and collaborated with the Qin Lab at The Ohio State University. In my hometown, it cut the distance driven by 31% compared with a simulated driver.
 
-I pitched the idea to Powell city officials and presented it at the 2023 Interdisciplinary Research Fall Forum, hosted by The Ohio State University's Translational Data Analytics Institute.
+I pitched it to the city and presented it at the 2023 Interdisciplinary Research Fall Forum, hosted by Ohio State's Translational Data Analytics Institute.
 
 **[See the poster (PDF)](poster.pdf)**
 
@@ -14,11 +14,9 @@ I pitched the idea to Powell city officials and presented it at the 2023 Interdi
 
 ## The problem
 
-This started as a high school project. While I was learning to drive, I noticed how inconsistently the roads were plowed on my way to school. I looked into it, met with my city officials, and found that each driver was choosing their own route.
+While I was learning to drive, I noticed how inconsistently the roads were plowed on my way to school. I investigated this, met with my city planner, and learned that route selection within districts was left up to the driver's discretion, with no explicit procedure. This led to an inconsistent and less efficient process: some main roads weren't plowed urgently enough, while other roads got driven three or four times.
 
 Winter road preparation is difficult, in both timely implementation and cost-efficiency to the taxpayer. Currently the City of Powell has separated the city into districts, with each district assigned to a driver. The roads are assigned priorities ranging from 1-4 (4 being the highest), ideally the driver would choose a road with a higher priority over a road with a lower priority, but it is not a requirement.
-
-The current approach involves drivers using their discretion to navigate the roads without a premeditated route, leading to an inconsistent and less efficient process. Some main roads weren't plowed urgently enough, while other roads got driven three or four times.
 
 The goal is one planned route that covers every road at least once, favors the important ones, and wastes as little driving as possible.
 
