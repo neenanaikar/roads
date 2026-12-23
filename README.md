@@ -14,7 +14,7 @@ I pitched the idea to Powell city officials and presented it at the 2023 Interdi
 
 ## The problem
 
-This started as a high school project. While I was learning to drive, I noticed how inconsistently the roads were plowed on my way to school. I looked into why, and found that each driver was choosing their own route.
+This started as a high school project. While I was learning to drive, I noticed how inconsistently the roads were plowed on my way to school. I looked into it, met with my city officials, and found that each driver was choosing their own route.
 
 Winter road preparation is difficult, in both timely implementation and cost-efficiency to the taxpayer. Currently the City of Powell has separated the city into districts, with each district assigned to a driver. The roads are assigned priorities ranging from 1-4 (4 being the highest), ideally the driver would choose a road with a higher priority over a road with a lower priority, but it is not a requirement.
 
