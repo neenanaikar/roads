@@ -10,7 +10,7 @@ I pitched the idea to Powell city officials and presented it at the 2023 Interdi
 
 ## The problem
 
-Powell splits the city into districts and gives each one to a driver. Every road has a priority from 1 to 4, with 4 the most important. Drivers choose their own way around, so routes are inconsistent and some roads get driven three or four times.
+Powell splits the city into districts and gives each one to a driver. Every road has a priority from 1 to 4, with 4 the most important. But the route itself was left to each driver's discretion. That meant some main roads weren't plowed urgently enough, routes were inconsistent, and some roads got driven three or four times.
 
 The goal is one planned route that covers every road at least once, favors the important ones, and wastes as little driving as possible.
 
